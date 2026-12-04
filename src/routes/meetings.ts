@@ -1,6 +1,6 @@
 import express from 'express';
 import { Meeting } from '../models/meeting.js';
-import { AuthenticatedRequest } from '../auth.middleware.js';
+import type { AuthenticatedRequest } from '../auth.middleware.js';
 
 export const router = express.Router();
 
@@ -14,8 +14,8 @@ router.get('/', async (req: AuthenticatedRequest, res) => {
       page: req.query.page,
       data: meetings,
     });
-  } catch (err) {
-    res.status(500).json({ message: (err as Error).message });
+  } catch (error) {
+    res.status(500).json({ message: (error as Error).message });
   }
 });
 
@@ -34,11 +34,11 @@ router.get('/stats', async (req: AuthenticatedRequest, res) => {
         averageDuration: 45.3,
       },
       topParticipants: [
-        { participant: "John Doe", meetingCount: 20 },
-        { participant: "Jane Smith", meetingCount: 18 },
-        { participant: "Bob Johnson", meetingCount: 15 },
-        { participant: "Alice Brown", meetingCount: 12 },
-        { participant: "Charlie Davis", meetingCount: 10 },
+        { participant: 'John Doe', meetingCount: 20 },
+        { participant: 'Jane Smith', meetingCount: 18 },
+        { participant: 'Bob Johnson', meetingCount: 15 },
+        { participant: 'Alice Brown', meetingCount: 12 },
+        { participant: 'Charlie Davis', meetingCount: 10 },
       ],
       meetingsByDayOfWeek: [
         { dayOfWeek: 1, count: 10 },
@@ -51,8 +51,8 @@ router.get('/stats', async (req: AuthenticatedRequest, res) => {
       ],
     };
     res.json(stats);
-  } catch (err) {
-    res.status(500).json({ message: (err as Error).message });
+  } catch (error) {
+    res.status(500).json({ message: (error as Error).message });
   }
 });
 

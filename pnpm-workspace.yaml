@@ -1,0 +1,7 @@
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - '@firefliesai/*'
+
+allowBuilds:
+  esbuild: true
+  lefthook: true
