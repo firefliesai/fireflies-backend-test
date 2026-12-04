@@ -5,7 +5,7 @@ This project looks awful, somebody really messed it up. Can you help us fix it?
 ## Instructions
 
 Clone (**don't fork**) this repo, and set up the project locally.
-Ensure that you have MongoDB running locally, and Node.js 26 (see `.nvmrc`) with pnpm (see `packageManager` in `package.json`, e.g. via `corepack enable`).
+Ensure that you have MongoDB running locally, and Node.js 26 (see `.nvmrc`) with pnpm (version in `packageManager` in `package.json`; Node 25+ no longer bundles Corepack, so run `npm install --global corepack && corepack enable` or see https://pnpm.io/installation).
 
 ```
 pnpm install
