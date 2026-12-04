@@ -15,7 +15,6 @@
     "lint:check": "oxlint --max-warnings=0",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "prepare": "lefthook install",
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
@@ -29,7 +28,6 @@
     "@types/jsonwebtoken": "^9.0.7",
     "@types/mongoose": "^5.11.97",
     "@types/node": "^22.7.5",
-    "lefthook": "^2.2.4",
     "nodemon": "^3.1.7",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",

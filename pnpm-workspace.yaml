@@ -4,4 +4,3 @@ minimumReleaseAgeExclude:
 
 allowBuilds:
   esbuild: true
-  lefthook: true
