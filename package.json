@@ -1,16 +1,22 @@
 {
   "name": "fireflies-backend-test",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "index.js",
   "scripts": {
     "start": "node --import=tsx src/server.ts",
-    "seed": "node --import=tsx src/seed.ts"
+    "seed": "node --import=tsx src/seed.ts",
+    "typecheck": "tsrs --noEmit -p tsconfig.json",
+    "lint": "oxlint --fix",
+    "lint:check": "oxlint --max-warnings=0",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test": "vitest run --passWithNoTests"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
     "dotenv": "^16.4.5",
     "express": "^4.21.1",
@@ -23,8 +29,16 @@
     "@types/mongoose": "^5.11.97",
     "@types/node": "^22.7.5",
     "nodemon": "^3.1.7",
-    "ts-node": "^10.9.2",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsrs": "7.1.0-beta.tsrs8",
     "tsx": "^4.19.1",
-    "typescript": "^5.6.3"
-  }
+    "typescript": "^5.6.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=26.14.0"
+  },
+  "packageManager": "pnpm@12.25.1"
 }

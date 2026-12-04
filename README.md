@@ -5,12 +5,12 @@ This project looks awful, somebody really messed it up. Can you help us fix it?
 ## Instructions
 
 Clone (**don't fork**) this repo, and set up the project locally.
-Ensure that you have MongoDB running locally, and node v22.
+Ensure that you have MongoDB running locally, and Node.js 26 (see `.nvmrc`) with pnpm (version in `packageManager` in `package.json`; Node 25+ no longer bundles Corepack, so run `npm install --global corepack && corepack enable` or see https://pnpm.io/installation).
 
 ```
-npm i
-npm run seed
-npm start
+pnpm install
+pnpm run seed
+pnpm start
 ```
 
 Create a new public repo on your GitHub, push your changes there and send us the link.
@@ -21,7 +21,7 @@ Create a new public repo on your GitHub, push your changes there and send us the
 - Add basic error handling and input validation to all endpoints.
 - It seems there is a very critical bug here. Can you spot it?
 - Also, it doesn't look very performant as the meeting count increases. Would it scale?
-- (Bonus) Implement basic unit tests for at least one endpoint.
+- (Bonus) Implement basic unit tests for at least one endpoint (Vitest is set up: `pnpm test`).
 
 ### API
 
